@@ -20,7 +20,7 @@
     "delay": "^5.0.0",
     "dotenv": "^8.6.0",
     "fs-extra": "^10.1.0",
-    "puppeteer": "^13.6.0",
+    "puppeteer": "^24.37.5",
     "puppeteer-core": "^13.6.0",
     "winston": "^3.7.2"
   },
