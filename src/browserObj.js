@@ -10,7 +10,7 @@ module.exports.startBrowser = async function startBrowser() {
     console.log('browser.js::[7] Opening the browser......')
     browser = await puppeteer.launch({
       headless: headless,
-      args: ['--disable-setuid-sandbox'],
+      args: ['--disable-setuid-sandbox', '--no-sandbox'],
       ignoreHTTPSErrors: true,
     })
     return browser
